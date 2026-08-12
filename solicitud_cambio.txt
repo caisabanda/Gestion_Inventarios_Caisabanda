@@ -1,0 +1,1 @@
+CR-004-SEM4: Agregar campo obligatorio Lote y fecha de caducidad en productos perecibles.
